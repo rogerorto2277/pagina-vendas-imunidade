@@ -1,6 +1,6 @@
 /* Meta Pixel com consentimento (LGPD). Preencha PIXEL_ID quando o pixel for criado. */
 (function(){
-  var PIXEL_ID = ""; // ex.: "1234567890123456"
+  var PIXEL_ID = "5881760351843511";
   var KEY = "consent_ads";
   var BUY = 'a[href*="pay.hotmart.com"]';
 
