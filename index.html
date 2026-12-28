@@ -14,8 +14,9 @@ h1,h2{font-family:Georgia,serif;line-height:1.15}
 .ouro{color:var(--o)}
 .btn{display:inline-block;background:var(--o);color:var(--v);font-weight:800;padding:16px 30px;border-radius:40px;text-decoration:none;font-size:1.05rem;box-shadow:0 8px 24px rgba(0,0,0,.35)}
 .btn:hover{filter:brightness(1.07)}
-section{padding:52px 0}
-.hero{display:grid;gap:28px;align-items:center;padding:44px 0 36px}
+section.w{padding:44px 20px}
+.hero{display:grid;gap:28px;align-items:center}
+header.w.hero{padding:36px 20px 30px}
 @media(min-width:800px){.hero{grid-template-columns:1.1fr .9fr}}
 .sel{display:inline-block;border:1px solid var(--o);color:var(--o);border-radius:30px;padding:4px 14px;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:14px}
 .hero h1{font-size:clamp(2rem,6vw,3.2rem);margin-bottom:14px}
@@ -42,7 +43,19 @@ h2{font-size:clamp(1.5rem,4vw,2.1rem);margin-bottom:22px;text-align:center}
 details{background:var(--v2);border-radius:12px;padding:14px 18px;margin-bottom:10px}
 summary{cursor:pointer;font-weight:700}
 details p{color:var(--m);margin-top:8px}
-footer{padding:30px 0 50px;font-size:.8rem;color:var(--m);text-align:center}
+footer.w{padding:30px 20px 50px;font-size:.8rem;color:var(--m);text-align:center}
+.preco-top{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin:0 0 16px}
+.preco-top b{font:700 2rem Georgia,serif;color:var(--o)}
+.preco-top span{color:var(--m);font-size:.92rem}
+.conf{display:flex;align-items:center;gap:12px;margin-top:18px;color:var(--m);font-size:.9rem}
+.conf img{width:46px;height:46px;border-radius:50%;object-fit:cover;object-position:50% 30%;border:2px solid var(--o)}
+.garantia{display:flex;gap:14px;align-items:flex-start;background:rgba(235,209,151,.08);border:1px solid rgba(235,209,151,.4);border-radius:14px;padding:14px 16px;margin:18px 0;text-align:left}
+.garantia b{color:var(--o)}
+.garantia p{color:var(--m);font-size:.92rem;margin-top:2px}
+.sum{columns:1;list-style:none;padding:0;counter-reset:c}
+@media(min-width:700px){.sum{columns:2;column-gap:14px}}
+.sum li{counter-increment:c;break-inside:avoid;background:var(--v2);border:1px solid rgba(235,209,151,.25);border-radius:12px;padding:12px 16px 12px 52px;margin-bottom:10px;position:relative;color:var(--t)}
+.sum li:before{content:counter(c);position:absolute;left:14px;top:50%;transform:translateY(-50%);width:26px;height:26px;border-radius:50%;background:var(--o);color:var(--v);font-weight:800;font-size:.85rem;display:grid;place-items:center}
 .fix{position:fixed;left:0;right:0;bottom:0;background:rgba(14,42,34,.96);padding:10px;text-align:center;display:none;z-index:9}
 @media(max-width:700px){.fix{display:block}body{padding-bottom:70px}}
 </style>
@@ -54,7 +67,9 @@ footer{padding:30px 0 50px;font-size:.8rem;color:var(--m);text-align:center}
     <span class="sel">Guia prático completo</span>
     <h1>Imunidade <span class="ouro">Inabalável</span></h1>
     <p>Pare de apostar em modinhas. Entenda o que a ciência mostra sobre vacinas, sono, alimentação e vitamina D, e siga um plano simples de 30 dias.</p>
-    <a class="btn" href="#oferta">Quero o guia</a>
+    <div class="preco-top"><b>R$ 19,90</b><span>PDF · acesso imediato · garantia de 7 dias</span></div>
+    <a class="btn" href="https://pay.hotmart.com/E109184795P">Quero o guia</a>
+    <div class="conf"><img src="img/dra.jpg" alt="Dra. Patrícia Miranda"><span>Dra. Patrícia Miranda<br>Médica · CRM-BA 13640</span></div>
   </div>
   <img src="img/capa.jpg" alt="Capa do ebook Imunidade Inabalável">
 </header>
@@ -76,6 +91,26 @@ footer{padding:30px 0 50px;font-size:.8rem;color:var(--m);text-align:center}
     <div class="c"><b>Gripe, Covid e mpox</b><p>Como se transmitem, sinais de alerta e quando procurar ajuda.</p></div>
     <div class="c"><b>Plano de 30 dias</b><p>Checklists e tabelas para colocar em prática.</p></div>
   </div>
+</section>
+
+<section class="w">
+  <h2>Os 14 capítulos do guia</h2>
+  <ul class="sum">
+    <li>Seu sistema imune em 5 minutos</li>
+    <li>Os principais inimigos: quem é quem</li>
+    <li>Vacinas: a camada mais forte de proteção</li>
+    <li>Sono: o reforço invisível</li>
+    <li>Alimentação, intestino, álcool e tabaco</li>
+    <li>Movimento e estresse</li>
+    <li>Vitamina D: o que a ciência mostra</li>
+    <li>Outros suplementos: vitamina C, zinco, probióticos</li>
+    <li>Mãos, ar e casa: bloqueando a transmissão</li>
+    <li>Mpox em foco</li>
+    <li>Adoeci: o que fazer e quando procurar ajuda</li>
+    <li>Grupos que merecem atenção extra</li>
+    <li>Mitos e verdades</li>
+    <li>Plano de 30 dias</li>
+  </ul>
 </section>
 
 <section class="w">
@@ -104,9 +139,10 @@ footer{padding:30px 0 50px;font-size:.8rem;color:var(--m);text-align:center}
     <ul>
       <li>14 capítulos + plano de 30 dias</li>
       <li>Checklists e referências oficiais</li>
-      <li>Garantia de 7 dias, conforme a Hotmart</li>
+      <li>Acesso imediato ao PDF após a confirmação do pagamento</li>
     </ul>
-    <p style="margin:18px 0"><a class="btn" href="https://pay.hotmart.com/E109184795P" id="comprar">Comprar agora</a></p>
+    <div class="garantia"><div style="font-size:1.6rem">🛡️</div><div><b>Garantia de 7 dias</b><p>Se o guia não for o que você esperava, você pode pedir o reembolso pela Hotmart em até 7 dias após a compra.</p></div></div>
+    <p style="margin:18px 0"><a class="btn" href="https://pay.hotmart.com/E109184795P" id="comprar">Comprar agora por R$ 19,90</a></p>
     <p style="font-size:.8rem;color:var(--m)">Pagamento seguro pela Hotmart.</p>
   </div>
 </section>
@@ -115,6 +151,9 @@ footer{padding:30px 0 50px;font-size:.8rem;color:var(--m);text-align:center}
   <h2>Perguntas rápidas</h2>
   <details><summary>Como recebo o ebook?</summary><p>Logo após a confirmação do pagamento, por e-mail e na área de membros da Hotmart.</p></details>
   <details><summary>Substitui consulta médica?</summary><p>Não. É material educativo. Converse com seu médico antes de iniciar suplementos ou mudar tratamentos.</p></details>
+  <details><summary>Como funciona a garantia?</summary><p>Você tem 7 dias, contados da compra, para pedir o reembolso diretamente pela Hotmart, sem complicação.</p></details>
+  <details><summary>Quais são as formas de pagamento?</summary><p>O pagamento é feito no checkout seguro da Hotmart, onde aparecem as opções disponíveis para a sua compra.</p></details>
+  <details><summary>O guia é só informação ou tem um plano prático?</summary><p>Os dois. São 14 capítulos em linguagem simples e um plano de 30 dias com checklists para colocar em prática.</p></details>
   <details><summary>Posso ler no celular?</summary><p>Sim. É um PDF, funciona em celular, tablet e computador, e também pode ser impresso.</p></details>
 </section>
 
