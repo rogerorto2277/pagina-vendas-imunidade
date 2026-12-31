@@ -11,7 +11,7 @@
     fbq('track', 'PageView');
     fbq('track', 'ViewContent', {content_name:'Imunidade Inabalável'});
     document.querySelectorAll(BUY).forEach(function(a){
-      a.addEventListener('click', function(){ fbq('track','InitiateCheckout',{content_name:'Imunidade Inabalável'}); });
+      a.addEventListener('click', function(){ fbq('trackCustom','ClicouComprar',{content_name:'Imunidade Inabalável'}); });
     });
   }
 
